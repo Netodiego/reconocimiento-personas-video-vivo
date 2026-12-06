@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------
+# DATOS PERSONALES: rostros (datos biométricos) y modelo entrenado
+# Nunca se suben a GitHub. Viven en la carpeta de Drive del docente.
+# ---------------------------------------------------------------
+data/
+datos/
+dataset/
+*.pt
+*.pth
+models/*
+!models/.gitkeep
+!models/face_detection_yunet_2023mar.onnx
+
+# Videos, fotos y capturas de la demo
+videos/
+capturas/
+fotos*/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Consentimientos firmados y otros documentos personales
+consentimientos/
+*consentimiento*firmado*
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Carpetas de trabajo del notebook y reportes (contienen nombres de archivos personales)
+datos_trabajo/
+reportes/
+
+# Planificación interna del equipo (incluye detalles de dataset y entrega)
+docs/PLAN_DE_TRABAJO.md

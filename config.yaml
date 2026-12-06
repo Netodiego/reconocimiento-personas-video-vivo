@@ -1,0 +1,41 @@
+# ------------------------------------------------------------------
+# Configuración de la aplicación de reconocimiento de personas
+# Cualquier valor puede sobrescribirse por línea de comandos
+# (ejecuta `python -m src.app --help` para ver las opciones).
+# ------------------------------------------------------------------
+
+# Modelo entrenado en Colab (se descarga de la carpeta de Drive, NO está en GitHub)
+modelo: models/modelo_reconocimiento.pt
+
+# Asigna aquí nombres visibles a las clases del modelo descargado.
+# Se deja vacío para no publicar identidades asociadas al dataset biométrico.
+nombres: {}
+
+# Umbral de confianza para «Desconocido».
+# null = usar el umbral calibrado en el notebook y guardado dentro del .pt
+umbral: 0.66
+
+camara:
+  indice: 1          # 0 = cámara integrada; 1, 2... = cámaras USB
+  ancho: 640
+  alto: 480
+  espejo: true       # voltea la imagen como un espejo (más natural para la demo)
+
+detector:
+  backend: yunet     # yunet (recomendado) | haar (respaldo, menos preciso)
+  modelo_yunet: models/face_detection_yunet_2023mar.onnx
+  confianza: 0.75    # score mínimo para aceptar una cara
+  tam_min: 40        # lado mínimo (px) de una cara para intentar reconocerla
+
+# Recorte del rostro: DEBE ser igual al usado en scripts/capturar_rostros.py
+# porque el modelo aprendió con recortes hechos de esta forma.
+recorte:
+  margen: 0.25       # agranda la caja un 25 % por lado (incluye frente, mentón y orejas)
+  tam: 256           # los recortes se guardan/procesan a 256x256 (luego CenterCrop 224)
+
+# Suavizado temporal de las probabilidades de cada cara entre fotogramas.
+# 0 = sin suavizado; 0.6 = 60 % del valor anterior + 40 % del nuevo.
+suavizado: 0.6
+
+# Hilos de CPU para PyTorch (null = automático)
+hilos_cpu: null
