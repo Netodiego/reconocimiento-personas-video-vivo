@@ -4,7 +4,7 @@ Aplicación de escritorio que detecta los rostros que aparecen en la cámara web
 
 > Proyecto de la asignatura **Análisis, Procesamiento y Aplicación de IA** · Séptimo A · Sistemas de Información · PUCE Sede Ambato · Docente: Ing. Alex Mora Parra, Mgtr.
 
-**Video demostrativo:** Pendiente de grabación y publicación. Añadir aquí el enlace cuando esté disponible.
+**Video demostrativo:** [Ver en YouTube](https://youtu.be/wPEXI9Mej5g)
 
 ---
 
