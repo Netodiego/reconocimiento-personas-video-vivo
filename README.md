@@ -63,7 +63,7 @@ El proceso completo está en [`notebooks/entrenamiento.ipynb`](notebooks/entrena
 ## Estructura del repositorio
 
 ```
-reconocimiento-personas/
+reconocimiento-personas-video-vivo/
 ├── README.md
 ├── requirements.txt
 ├── INICIAR_APP.bat             # doble clic para abrir la app en Windows
